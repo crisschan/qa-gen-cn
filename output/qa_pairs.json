@@ -1,30 +1,26 @@
 [
   {
-    "question": "What did the Tang king decree?",
+    "question": "What was the occasion for Tang Wang to send an imperial edict?",
     "answer": "大有唐王降敕封"
   },
   {
-    "question": "Who asked the Tang king a question?",
+    "question": "Who questioned Chanjong when he arrived at the temple?",
     "answer": "钦差玄奘问禅宗"
   },
   {
-    "question": "Where did Bodhidharma go on pilgrimage?",
-    "answer": "着意修持上鹫峰"
+    "question": "What was Xuanzang's intention while living in the mountains?",
+    "answer": "坚心磨琢寻龙穴，着意修持上鹫峰"
   },
   {
-    "question": "How many countries did Bodhidharma visit?",
+    "question": "How many countries did Xuanzang visit during his journey?",
     "answer": "多少国"
   },
   {
-    "question": "What happened to the pilgrims after departing from Chang'an?",
-    "answer": "马不停蹄"
+    "question": "Who sent Xuanzang out of Chang'an and what was the occasion?",
+    "answer": "蒙唐王与多官送出长安关外，一二日马不停蹄，早至法门寺"
   },
   {
-    "question": "Who welcomed the pilgrims at the Faxian Temple?",
-    "answer": "本寺住持上房长老"
-  },
-  {
-    "question": "How many monks were present at the Faxian Temple?",
+    "question": "How many monks greeted Xuanzang at the temple?",
     "answer": "五百余人"
   }
 ]

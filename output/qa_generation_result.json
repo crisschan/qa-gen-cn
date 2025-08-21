@@ -15,90 +15,79 @@
     "similarity_model": "paraphrase-multilingual-MiniLM-L12-v2"
   },
   "statistics": {
-    "total_generated": 7,
-    "total_validated": 7,
+    "total_generated": 6,
+    "total_validated": 6,
     "validation_rate": 1.0,
-    "average_question_length": 43.0,
-    "average_answer_length": 5.714285714285714
+    "average_question_length": 56.5,
+    "average_answer_length": 10.333333333333334
   },
   "qa_pairs": [
     {
-      "question": "What did the Tang king decree?",
+      "question": "What was the occasion for Tang Wang to send an imperial edict?",
       "answer": "大有唐王降敕封"
     },
     {
-      "question": "Who asked the Tang king a question?",
+      "question": "Who questioned Chanjong when he arrived at the temple?",
       "answer": "钦差玄奘问禅宗"
     },
     {
-      "question": "Where did Bodhidharma go on pilgrimage?",
-      "answer": "着意修持上鹫峰"
+      "question": "What was Xuanzang's intention while living in the mountains?",
+      "answer": "坚心磨琢寻龙穴，着意修持上鹫峰"
     },
     {
-      "question": "How many countries did Bodhidharma visit?",
+      "question": "How many countries did Xuanzang visit during his journey?",
       "answer": "多少国"
     },
     {
-      "question": "What happened to the pilgrims after departing from Chang'an?",
-      "answer": "马不停蹄"
+      "question": "Who sent Xuanzang out of Chang'an and what was the occasion?",
+      "answer": "蒙唐王与多官送出长安关外，一二日马不停蹄，早至法门寺"
     },
     {
-      "question": "Who welcomed the pilgrims at the Faxian Temple?",
-      "answer": "本寺住持上房长老"
-    },
-    {
-      "question": "How many monks were present at the Faxian Temple?",
+      "question": "How many monks greeted Xuanzang at the temple?",
       "answer": "五百余人"
     }
   ],
   "quality_analysis": [
     {
       "id": 1,
-      "question_length": 30,
+      "question_length": 62,
       "answer_length": 7,
-      "question": "What did the Tang king decree?",
+      "question": "What was the occasion for Tang Wang to send an imperial edict?",
       "answer": "大有唐王降敕封"
     },
     {
       "id": 2,
-      "question_length": 35,
+      "question_length": 54,
       "answer_length": 7,
-      "question": "Who asked the Tang king a question?",
+      "question": "Who questioned Chanjong when he arrived at the temple?",
       "answer": "钦差玄奘问禅宗"
     },
     {
       "id": 3,
-      "question_length": 39,
-      "answer_length": 7,
-      "question": "Where did Bodhidharma go on pilgrimage?",
-      "answer": "着意修持上鹫峰"
+      "question_length": 60,
+      "answer_length": 15,
+      "question": "What was Xuanzang's intention while living in the mountains?",
+      "answer": "坚心磨琢寻龙穴，着意修持上鹫峰"
     },
     {
       "id": 4,
-      "question_length": 41,
+      "question_length": 57,
       "answer_length": 3,
-      "question": "How many countries did Bodhidharma visit?",
+      "question": "How many countries did Xuanzang visit during his journey?",
       "answer": "多少国"
     },
     {
       "id": 5,
       "question_length": 60,
-      "answer_length": 4,
-      "question": "What happened to the pilgrims after departing from Chang'an?",
-      "answer": "马不停蹄"
+      "answer_length": 26,
+      "question": "Who sent Xuanzang out of Chang'an and what was the occasion?",
+      "answer": "蒙唐王与多官送出长安关外，一二日马不停蹄，早至法门寺"
     },
     {
       "id": 6,
-      "question_length": 47,
-      "answer_length": 8,
-      "question": "Who welcomed the pilgrims at the Faxian Temple?",
-      "answer": "本寺住持上房长老"
-    },
-    {
-      "id": 7,
-      "question_length": 49,
+      "question_length": 46,
       "answer_length": 4,
-      "question": "How many monks were present at the Faxian Temple?",
+      "question": "How many monks greeted Xuanzang at the temple?",
       "answer": "五百余人"
     }
   ]

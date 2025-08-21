@@ -14,8 +14,8 @@ from .super_json import SuperJSON,extract_json
 from .utils import load_document
 
 # A prompt that is very explicit about the desired JSON output format.
-QWEN_TEMPLATE=""""""
-PROMPT_TEMPLATE = QWEN_TEMPLATE+"""
+# QWEN_TEMPLATE=""""""
+PROMPT_TEMPLATE = """
 You are an expert assistant tasked with generating question-and-answer pairs from a given text.
 
 Based on the following text, please generate a list of QA pairs.

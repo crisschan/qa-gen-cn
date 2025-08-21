@@ -1,0 +1,14 @@
+[
+  {
+    "question": "什么是大模型?",
+    "answer": "大模型（Large Language Model，LLM）是一项革命性技术，通过在海量文本数据上进行训练，学习语言的复杂模式和知识。"
+  },
+  {
+    "question": "最著名的大模型有哪些?",
+    "answer": "目前，最著名的LLM包括OpenAI的GPT系列、Google的Gemini以及Meta的Llama系列。"
+  },
+  {
+    "question": "大模型可以执行哪些任务?",
+    "answer": "这些模型能够执行多种任务，如文本生成、摘要、翻译和问答，极大地推动了人机交互的发展。"
+  }
+]
