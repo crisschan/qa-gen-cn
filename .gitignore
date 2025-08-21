@@ -205,3 +205,9 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+.DS_Store
+upload_to_pypi.md
+upload.sh
+PACKAGING_SUMMARY.md
+qa_gen_cn/.vscode/launch.json
+tests/README.md

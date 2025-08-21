@@ -1,0 +1,16 @@
+=== QA Pairs 生成和验证统计报告 ===
+
+文档路径: examples/1.txt
+LLM配置: {'provider': 'ollama', 'model': 'llama3.1:8b'}
+
+统计信息:
+- 总生成数量: 7
+- 验证通过数量: 7
+- 验证通过率: 100.00%
+- 平均问题长度: 43.0 字符
+- 平均答案长度: 5.7 字符
+
+验证配置:
+- uniqueness_distance_threshold: 0.1
+- uniqueness_check_enabled: True
+- similarity_model: paraphrase-multilingual-MiniLM-L12-v2

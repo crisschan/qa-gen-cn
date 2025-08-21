@@ -1,0 +1,15 @@
+include README.md
+include requirements.txt
+include LICENSE
+include pyproject.toml
+include pytest.ini
+
+recursive-include examples *.py *.txt *.md
+recursive-include tests *.py *.txt *.md
+
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]
+recursive-exclude * .DS_Store
+recursive-exclude * .pytest_cache
+recursive-exclude * .vscode
+recursive-exclude * output

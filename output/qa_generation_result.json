@@ -1,0 +1,105 @@
+{
+  "document_path": "examples/1.txt",
+  "llm_config": {
+    "provider": "ollama",
+    "model": "llama3.1:8b"
+  },
+  "generation_config": {
+    "chunk_size": 4000,
+    "chunk_overlap": 20,
+    "show_chunks": true
+  },
+  "validation_config": {
+    "uniqueness_distance_threshold": 0.1,
+    "uniqueness_check_enabled": true,
+    "similarity_model": "paraphrase-multilingual-MiniLM-L12-v2"
+  },
+  "statistics": {
+    "total_generated": 7,
+    "total_validated": 7,
+    "validation_rate": 1.0,
+    "average_question_length": 43.0,
+    "average_answer_length": 5.714285714285714
+  },
+  "qa_pairs": [
+    {
+      "question": "What did the Tang king decree?",
+      "answer": "大有唐王降敕封"
+    },
+    {
+      "question": "Who asked the Tang king a question?",
+      "answer": "钦差玄奘问禅宗"
+    },
+    {
+      "question": "Where did Bodhidharma go on pilgrimage?",
+      "answer": "着意修持上鹫峰"
+    },
+    {
+      "question": "How many countries did Bodhidharma visit?",
+      "answer": "多少国"
+    },
+    {
+      "question": "What happened to the pilgrims after departing from Chang'an?",
+      "answer": "马不停蹄"
+    },
+    {
+      "question": "Who welcomed the pilgrims at the Faxian Temple?",
+      "answer": "本寺住持上房长老"
+    },
+    {
+      "question": "How many monks were present at the Faxian Temple?",
+      "answer": "五百余人"
+    }
+  ],
+  "quality_analysis": [
+    {
+      "id": 1,
+      "question_length": 30,
+      "answer_length": 7,
+      "question": "What did the Tang king decree?",
+      "answer": "大有唐王降敕封"
+    },
+    {
+      "id": 2,
+      "question_length": 35,
+      "answer_length": 7,
+      "question": "Who asked the Tang king a question?",
+      "answer": "钦差玄奘问禅宗"
+    },
+    {
+      "id": 3,
+      "question_length": 39,
+      "answer_length": 7,
+      "question": "Where did Bodhidharma go on pilgrimage?",
+      "answer": "着意修持上鹫峰"
+    },
+    {
+      "id": 4,
+      "question_length": 41,
+      "answer_length": 3,
+      "question": "How many countries did Bodhidharma visit?",
+      "answer": "多少国"
+    },
+    {
+      "id": 5,
+      "question_length": 60,
+      "answer_length": 4,
+      "question": "What happened to the pilgrims after departing from Chang'an?",
+      "answer": "马不停蹄"
+    },
+    {
+      "id": 6,
+      "question_length": 47,
+      "answer_length": 8,
+      "question": "Who welcomed the pilgrims at the Faxian Temple?",
+      "answer": "本寺住持上房长老"
+    },
+    {
+      "id": 7,
+      "question_length": 49,
+      "answer_length": 4,
+      "question": "How many monks were present at the Faxian Temple?",
+      "answer": "五百余人"
+    }
+  ]
+}
