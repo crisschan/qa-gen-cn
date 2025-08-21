@@ -181,47 +181,7 @@ validated_pairs = validator.validate(qa_pairs, doc_content)
 print(f"生成 {len(qa_pairs)} 个QA pairs，验证通过 {len(validated_pairs)} 个")
 ```
 
-#### 批量处理多个文档
 
-```python
-import os
-from qa_gen_cn import generate_qa_pairs
-
-def process_multiple_documents(doc_dir, output_dir):
-    """批量处理多个文档"""
-    if not os.path.exists(output_dir):
-        os.makedirs(output_dir)
-    
-    for filename in os.listdir(doc_dir):
-        if filename.endswith('.txt'):
-            doc_path = os.path.join(doc_dir, filename)
-            output_path = os.path.join(output_dir, f"{filename}_qa.json")
-            
-            print(f"处理文档: {filename}")
-            
-            try:
-                qa_pairs = generate_qa_pairs(
-                    doc_path=doc_path,
-                    llm_provider="ollama",
-                    llm_model="llama3.1:8b",
-                    validation_config={
-                        "keyword_top_n": 15
-                    }
-                )
-                
-                # 保存结果
-                import json
-                with open(output_path, 'w', encoding='utf-8') as f:
-                    json.dump(qa_pairs, f, ensure_ascii=False, indent=2)
-                
-                print(f"✓ 完成 {filename}，生成 {len(qa_pairs)} 个QA pairs")
-                
-            except Exception as e:
-                print(f"✗ 处理 {filename} 失败: {e}")
-
-# 使用示例
-process_multiple_documents("documents/", "output/")
-```
 
 ## 📊 输出结果
 
